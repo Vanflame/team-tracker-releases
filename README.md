@@ -38,6 +38,8 @@ duty. For field crews, riders and site teams.
 | **Timeline** | Trips, clock events and photos of each shift, in order |
 | **Drive view** | A 3D driving view with your speed, which re-routes when you turn off |
 | **Leader controls** | Remove or block a member, or let them sign in on a new phone |
+| **Private teams** | The leader can ask for a passcode, on phones and on the web map |
+| **Email account** | Get back into your team on a new phone |
 | **Dark mode** | Follows the phone, or pick light or dark in Settings |
 | **Updates** | New versions download in the app, with what changed |
 
@@ -50,7 +52,7 @@ duty. For field crews, riders and site teams.
     <td width="33%"><img src="docs/assets/home.png" alt="Home screen"></td>
   </tr>
   <tr>
-    <td align="center"><b>1. Create or join</b><br>Join with a 6-character team code</td>
+    <td align="center"><b>1. Create or join</b><br>Join with a 6-character team code (and a passcode for private teams)</td>
     <td align="center"><b>2. Allow access</b><br>One screen for every permission</td>
     <td align="center"><b>3. Clock in</b><br>Take the photo and you are on duty</td>
   </tr>
@@ -63,14 +65,16 @@ Full steps are in the [install guide](docs/install.md).
 <img src="docs/assets/console.png" alt="Web console with the team list and live map">
 
 Open [tracker.vanflame.dev](https://tracker.vanflame.dev) on a computer and
-enter your team code to watch the map and the day's activity.
+enter your team code (and the passcode, for a private team) to watch the map and the
+day's activity.
 
 ## Before you use it
 
 - **While you are clocked in, your location is shared with your team**,
   including with the screen off. It stops when you clock out.
-- **Keep the team code private.** Anyone who has it can open the web console and
-  see the team's locations and photos.
+- **Choose Private if the team is sensitive.** In a public team, anyone with the
+  team code can join or open the web console and see locations and photos. A
+  private team also asks for the leader's passcode.
 - See [why each permission is needed](docs/permissions.md).
 - Download only from this repository's
   [Releases](https://github.com/Vanflame/team-tracker-releases/releases) page.

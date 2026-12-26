@@ -1,5 +1,10 @@
 # Release history
 
+## 1.0.1
+
+- Create an account with your email, so you get back into your team on a new phone
+- Teams can be private: joining and the web map need the leader's passcode
+
 ## 1.0.0
 
 First public release.

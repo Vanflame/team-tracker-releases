@@ -13,12 +13,17 @@ build. Read [Coming from an earlier build](troubleshooting.md#coming-from-an-ear
 
 ## Set up
 
-**Leader:** choose **Create team**, enter your name and a team name. Share the
-6-character code with your members. Then open **Settings**, find your
+**Account:** create one with your email and a password, then enter the 6-digit
+code we email you. It gets you back into your team on a new phone.
+
+**Leader:** choose **Create team**, enter your name and a team name, and pick
+**Public** or **Private** (private teams need a passcode you choose). Share the
+6-character code, and the passcode, with your members. Then open **Settings**, find your
 **recovery code** and write it down. It is how you get your leader account back
 after reinstalling or changing phones.
 
-**Member:** choose **Join team**, enter your name and the team code.
+**Member:** choose **Join team**, enter your name and the team code. A private
+team then asks for its passcode.
 
 On the permissions screen tap the button and answer each question:
 

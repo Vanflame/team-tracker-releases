@@ -8,10 +8,15 @@ Your phone has not sent a location recently. Check that:
 - location is on, set to **Precise** and **Allow all the time**,
 - battery saving is not stopping the app (Android **Settings > Apps > Team Tracker > Battery > Unrestricted**).
 
+## The email code does not arrive
+
+Look in spam. A new code can be sent once a minute: go back to sign in and enter
+your email and password again.
+
 ## "Someone already uses that name"
 
-A name alone does not open an existing account. If it is you on a new or
-reinstalled phone, ask your leader to tap your name, then **Sign in on a new
+A name alone does not open an existing account. Signing in with the same email
+brings you back by itself. Without that, on a new or reinstalled phone, ask your leader to tap your name, then **Sign in on a new
 phone**, and join again within 24 hours.
 
 ## "That is the team leader's name"

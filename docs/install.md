@@ -22,7 +22,8 @@ code we email you. It gets you back into your team on a new phone.
 account is how you get your leader place back after reinstalling or changing phones.
 
 **Member:** tap the invite link your leader sends. If you do not have the app yet,
-install it from that page, then tap the link again. Or choose **Join team**, enter your name and the team code. A private
+tap **Download the app** on that page. After you install it and
+create your account, your invite is waiting. Or choose **Join team**, enter your name and the team code. A private
 team then asks for its passcode.
 
 On the permissions screen tap the button and answer each question:

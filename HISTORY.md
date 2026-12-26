@@ -1,5 +1,10 @@
 # Release history
 
+## 1.0.3
+
+- A phone that is standing still no longer wanders on the team map
+- An invite link now survives installing the app: the invite is waiting after you create your account
+
 ## 1.0.2
 
 - The website has its own sign in and shows your teams; a team code alone no longer opens the map

@@ -21,7 +21,7 @@ phone**, and join again within 24 hours.
 
 ## "That is the team leader's name"
 
-Leaders get their account back with the **recovery code** from Settings.
+If you are the leader, sign in with the email you used, then join with your team code.
 
 ## "The team leader blocked you from this team"
 
@@ -30,8 +30,8 @@ Only the leader can change this.
 ## Coming from an earlier build
 
 Earlier test builds cannot be updated in place: they must be uninstalled, which
-signs you out. **Before uninstalling**, a leader needs a recovery code, and a
-member needs the leader ready to allow a sign-in on a new phone.
+signs you out. Members need the leader ready to allow a sign-in on a new phone.
+A leader should get in touch through the project page before uninstalling.
 
 ## The update will not install
 

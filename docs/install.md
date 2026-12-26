@@ -18,11 +18,11 @@ code we email you. It gets you back into your team on a new phone.
 
 **Leader:** choose **Create team**, enter your name and a team name, and pick
 **Public** or **Private** (private teams need a passcode you choose). Share the
-6-character code, and the passcode, with your members. Then open **Settings**, find your
-**recovery code** and write it down. It is how you get your leader account back
-after reinstalling or changing phones.
+6-character code, and the passcode, with your members. Your email
+account is how you get your leader place back after reinstalling or changing phones.
 
-**Member:** choose **Join team**, enter your name and the team code. A private
+**Member:** tap the invite link your leader sends. If you do not have the app yet,
+install it from that page, then tap the link again. Or choose **Join team**, enter your name and the team code. A private
 team then asks for its passcode.
 
 On the permissions screen tap the button and answer each question:

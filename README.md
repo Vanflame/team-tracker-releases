@@ -12,7 +12,7 @@ duty. For field crews, riders and site teams.
 [![Latest release](https://img.shields.io/github/v/release/Vanflame/team-tracker-releases)](https://github.com/Vanflame/team-tracker-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Android-0E6B5C)](https://github.com/Vanflame/team-tracker-releases/releases/latest)
 
-**[Download the APK](https://github.com/Vanflame/team-tracker-releases/releases/latest)** · [Open the web console](https://tracker.vanflame.dev) · [Install guide](docs/install.md) · [Troubleshooting](docs/troubleshooting.md)
+**[Download the APK](https://tracker.vanflame.dev/download)** · [Open the web console](https://tracker.vanflame.dev) · [Install guide](docs/install.md) · [Troubleshooting](docs/troubleshooting.md)
 
 </div>
 
@@ -65,7 +65,7 @@ Full steps are in the [install guide](docs/install.md).
 <img src="docs/assets/console.png" alt="Web console with the team list and live map">
 
 Open [tracker.vanflame.dev](https://tracker.vanflame.dev) on a computer and
-enter your team code (and the passcode, for a private team) to watch the map and the
+sign in with the email you use in the app. Pick your team to watch the map and the
 day's activity.
 
 ## Before you use it
@@ -73,8 +73,8 @@ day's activity.
 - **While you are clocked in, your location is shared with your team**,
   including with the screen off. It stops when you clock out.
 - **Choose Private if the team is sensitive.** In a public team, anyone with the
-  team code can join or open the web console and see locations and photos. A
-  private team also asks for the leader's passcode.
+  team code can join, and members see locations and photos. A private team also
+  asks for the leader's passcode.
 - See [why each permission is needed](docs/permissions.md).
 - Download only from this repository's
   [Releases](https://github.com/Vanflame/team-tracker-releases/releases) page.
@@ -84,7 +84,7 @@ Screenshots use demo data.
 ## Support
 
 Open an [issue](https://github.com/Vanflame/team-tracker-releases/issues) if you
-run into a problem. Do not include your team code, recovery code or photos.
+run into a problem. Do not include your team code, passcode or photos.
 
 ## History
 

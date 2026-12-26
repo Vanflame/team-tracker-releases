@@ -1,5 +1,13 @@
 # Release history
 
+## 1.0.2
+
+- The website has its own sign in and shows your teams; a team code alone no longer opens the map
+- Six-box entry for email codes, and confirm password at sign up
+- Terms and Privacy Policy
+- Share sends an invite link that opens the app and joins the team
+- Recovery codes are gone: your email account gets you back in
+
 ## 1.0.1
 
 - Create an account with your email, so you get back into your team on a new phone
